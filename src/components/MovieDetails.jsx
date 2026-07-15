@@ -52,7 +52,7 @@ const MovieDetails = () => {
 
   return (
     <div
-      className="relative w-full px-[10%] pt-10 pb-20 text-white"
+      className="detail-page relative w-full px-[10%] pt-10 pb-20 text-white"
       style={{
         backgroundImage: bg
           ? `url(https://image.tmdb.org/t/p/original${bg})`

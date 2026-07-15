@@ -54,7 +54,7 @@ const TvDetails = () => {
 
   return (
     <div
-      className="relative min-h-screen w-full px-[10%] pt-10 pb-20 text-white"
+      className="detail-page relative min-h-screen w-full px-[10%] pt-10 pb-20 text-white"
       style={{
         background: bg
           ? `linear-gradient(to bottom, rgba(0,0,0,.7), rgba(0,0,0,.95)),

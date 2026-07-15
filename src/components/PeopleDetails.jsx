@@ -7,7 +7,7 @@ import { useNavigate, useParams, Outlet } from "react-router-dom";
 import { asyncloadpeople, removepeople } from "../store/actions/personActions";
  
 
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 
 import Loading from "./Loading";
 import HorizantalCards from "./Partials/HorizantalCards";
@@ -51,7 +51,7 @@ const PeopleDetails = () => {
 
   return (
     <div
-      className="relative w-full min-h-screen px-[10%] pt-10 pb-20 text-white"
+      className="detail-page relative w-full min-h-screen px-[10%] pt-10 pb-20 text-white"
       style={{
         backgroundImage: bg
           ? `url(https://image.tmdb.org/t/p/original${bg})`
@@ -81,7 +81,7 @@ const PeopleDetails = () => {
 
         {/* HEADER */}
         <div className="flex gap-10 items-start">
-          <motion.img
+          <Motion.img
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}

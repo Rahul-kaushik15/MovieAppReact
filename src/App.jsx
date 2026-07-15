@@ -18,7 +18,7 @@ import Trailer from './components/Partials/Trailer';
 
 const App = () => {
   return (
-    <div className='bg-[#1F1E24] w-screen h-screen text-white flex'>
+    <div className="app-shell">
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/trending' element={<Trending />} />

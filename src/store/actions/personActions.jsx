@@ -3,7 +3,7 @@ export { removepeople } from '../reducers/peopleslice';
 import axios from '../../utils/axios';
 import { loadpeople } from '../reducers/peopleslice';
 
-export const asyncloadpeople = (id) => async (dispatch, getState) => {
+export const asyncloadpeople = (id) => async (dispatch) => {
     // console.log(dispatch)
   try {
     const detail = await axios.get(`/person/${id}`);

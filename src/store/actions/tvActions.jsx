@@ -3,7 +3,7 @@ export { removetv } from '../reducers/tvslice';
 import axios from '../../utils/axios';
 import { loadtv } from '../reducers/tvslice';
 
-export const asyncloadtv = (id) => async (dispatch, getState) => {
+export const asyncloadtv = (id) => async (dispatch) => {
     console.log(dispatch)
   try {
     const detail = await axios.get(`/tv/${id}`);

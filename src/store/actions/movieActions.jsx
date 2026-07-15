@@ -3,7 +3,7 @@ export { removemovie } from '../reducers/movieSlice';
 import axios from '../../utils/axios';
 import { loadmovie } from '../reducers/movieSlice';
 
-export const asyncloadmovie = (id) => async (dispatch, getState) => {
+export const asyncloadmovie = (id) => async (dispatch) => {
     // console.log(dispatch)
   try {
     const detail = await axios.get(`/movie/${id}`);
